@@ -121,19 +121,23 @@ Este proyecto prepara las variables predictivas, pero no construye todavía una 
 - Google Colab.
 - GitHub.
 
-  ## 8.1 Configuración del entorno
+## 9. Configuración del entorno
 
-El proyecto fue desarrollado utilizando Google Colab,
-sin necesidad de instalar un motor de base de datos
-localmente.
+El proyecto fue desarrollado utilizando Google Colab, sin necesidad de instalar un motor de base de datos localmente.
 
-Para configurar el entorno se instalaron las siguientes
-librerías:
+Para configurar el entorno se instalaron las siguientes librerías:
 
 ```python
 !pip install duckdb pandas
+```
 
-## 9. Ejecución del proyecto
+Se utilizó DuckDB como motor SQL analítico y Pandas para la visualización y manipulación de los resultados.
+
+La base de datos se creó desde Python mediante una conexión a DuckDB y se organizaron los datos en tres tablas relacionadas: clientes, pedidos y detalle_pedidos.
+
+Las consultas SQL se ejecutaron directamente desde Google Colab utilizando DuckDB.
+
+## 10. Ejecución del proyecto
 
 1. Abrir Google Colab.
 2. Instalar DuckDB y Pandas.
@@ -142,7 +146,7 @@ librerías:
 5. Ejecutar el script `features_churn.sql` en DuckDB.
 6. Visualizar el resultado mediante Pandas.
 
-## 10. Resultado final
+## 11. Resultado final
 
 Se obtuvo un dataset de características por cliente que contiene:
 
