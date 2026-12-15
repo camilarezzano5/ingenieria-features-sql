@@ -121,6 +121,18 @@ Este proyecto prepara las variables predictivas, pero no construye todavía una 
 - Google Colab.
 - GitHub.
 
+  ## 8.1 Configuración del entorno
+
+El proyecto fue desarrollado utilizando Google Colab,
+sin necesidad de instalar un motor de base de datos
+localmente.
+
+Para configurar el entorno se instalaron las siguientes
+librerías:
+
+```python
+!pip install duckdb pandas
+
 ## 9. Ejecución del proyecto
 
 1. Abrir Google Colab.
